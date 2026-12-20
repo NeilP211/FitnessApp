@@ -1,6 +1,6 @@
 import java.util.*;
 public class Weight {
-    private ArrayList<Double> weight;
+    private ArrayList<Double> weight = new ArrayList<>();
     private double goalweight;
     private int day;
     private boolean kg;
