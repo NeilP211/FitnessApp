@@ -51,13 +51,14 @@ public class Macros {
         System.out.println("-------------");
     }
     public void addmeal(int p,int f,int c,int s){
-        carbs = c;
-        protein = p;
-        fat = f;
-        sodium = s;
+        carbs += c;
+        protein += p;
+        fat += f;
+        sodium += s;
+        calories += 4 * p + 9 * f + 4 * c;
     }
     public void drinkwater(int w){
-        water = w;
+        water += w;
     }
     
 
