@@ -47,7 +47,7 @@ public class Macros {
         System.out.println("Goal Carbs: " + goalcarbs);
         System.out.println("Goal Fat: " + goalfat);
         System.out.println("Goal Water: " + goalwater);
-        System.out.println("Goal Salt: " + sodium);
+        System.out.println("Goal Salt: " + goalsodium);
         System.out.println("-------------");
     }
     public void addmeal(int p,int f,int c,int s){
@@ -63,16 +63,16 @@ public class Macros {
 
     public void displaymacros(){
         System.out.println("-------------");
-        System.out.println("Total calories: " + calories +"/Goal Calories: " + calories);
-        System.out.println("Protein: " + protein + "/Goal Protein: " + protein);
-        System.out.println("Carbs: " + carbs + "/Goal Carbs: " + carbs);
-        System.out.println("Fat: " + fat + "/Goal Fat: " + fat);
+        System.out.println("Total calories: " + calories +"/Goal Calories: " + goalcalories);
+        System.out.println("Protein: " + protein + "/Goal Protein: " + goalprotein);
+        System.out.println("Carbs: " + carbs + "/Goal Carbs: " + goalcarbs);
+        System.out.println("Fat: " + fat + "/Goal Fat: " + goalfat);
         System.out.println("-------------");
     }
     
     public void displaymicros(){
         System.out.println("-------------");
-        System.out.println("Total water: " + water + "Goal Water: " + water);
+        System.out.println("Total water: " + water + "Goal Water: " + goalwater);
         System.out.println("Total salt intake: " + sodium);
         System.out.println("-------------");
     }
